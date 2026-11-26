@@ -1,0 +1,6 @@
+{
+  "name": "TAG Games",
+  "description": "Loja especializada em consoles PlayStation 5, PS5 Pro, Xbox Series X|S, Nintendo Switch 2, jogos, acessórios originais e upgrade de consoles com garantia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
